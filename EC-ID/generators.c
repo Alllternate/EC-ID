@@ -16,6 +16,8 @@ unsigned int check_digit(const unsigned int* id);
 
 void id2string(const unsigned int*input, char* output, unsigned int lenght);
 
+unsigned int sum_products(const unsigned int* input, unsigned int lenght);
+
 void print_summary(unsigned long long* status, bool save_to_file, char* file_name);
 
 void random_id(unsigned specific_province) {
@@ -176,7 +178,7 @@ unsigned int check_digit(const unsigned int* id) {
 }
 
 void id2string(const unsigned int* input, char* output, unsigned int lenght) {
-	for (int i = 0; i < lenght+1; i++) {
+	for (unsigned int i = 0; i < lenght+1; i++) {
 		if (i == lenght) {
 			output[i] = '\0';
 			break;
@@ -187,7 +189,7 @@ void id2string(const unsigned int* input, char* output, unsigned int lenght) {
 
 unsigned int sum_products(const unsigned int* input, unsigned int lenght) {
 	unsigned int sum = 0;
-	for (int i = 0; i < lenght; i++) {
+	for (unsigned int i = 0; i < lenght; i++) {
 		sum += input[i];
 	}
 	return sum;
